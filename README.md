@@ -250,7 +250,7 @@ Threshold Limit = 1  -- Defined organizational risk benchmark line (100%)
 📁 01_PowerBI_Agent_Misconduct_Investigation/
 │
 ├── 📁 Assets/                 # Contains dashboard page screenshot previews (.png)
-├── 📁 📄 data_generator_compliance_analytics.py # Python script used for simulation & data generation02_Data_Source/            
+├── 📄 data_generator_compliance_analytics.py # Python script used for simulation & data generation02_Data_Source/            
 └── 📄 README.md                  # Project documentation (this file)
 ```
 
