@@ -249,28 +249,16 @@ Threshold Limit = 1  -- Defined organizational risk benchmark line (100%)
 ```
 📁 01_PowerBI_Agent_Misconduct_Investigation/
 │
-├── 📁 01_Assets/                 # Contains dashboard page screenshot previews (.png)
-├── 📁 02_Data_Source/            
-│   ├── 📁 raw_data/ # Contains processed CSV data
-    ├── 📄 data_generator_compliance_analytics.py # Python script used for simulation & data generation
-├── 📁 03_Workbook/            # Contains the Power BI Desktop working file (.pbix)
+├── 📁 Assets/                 # Contains dashboard page screenshot previews (.png)
+├── 📁 📄 data_generator_compliance_analytics.py # Python script used for simulation & data generation02_Data_Source/            
 └── 📄 README.md                  # Project documentation (this file)
 ```
 
 7\. How to Access & Explore
 
-### 7.1. Review Visuals & UI/UX:
+### Review Visuals & UI/UX:
 
 Open the `01_Assets/` folder to inspect high-resolution screenshots of the dashboard without needing Power BI installed.
-
-### 7.2. Explore the Raw Data & Python Script:
-
-Navigate to `02_Data_Source/` to review how the dataset was simulated using Python (`generate_dummy_data.py`) and check the `pbi_fact_policy.csv` source file.
-
-### 7.3. Download and Interact with the Power BI Report:
-
-1. Download the `Agent_Misconduct_Investigation.pbix` file from the `03_Workbook/` folder.  
-2. Open it using **Power BI Desktop** to test interactive features, such as clicking on agent names or utilizing the **Drill-through** feature to examine specific policy details.
 
 ## Author & Contact
 
