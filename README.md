@@ -258,7 +258,7 @@ Threshold Limit = 1  -- Defined organizational risk benchmark line (100%)
 
 ### Review Visuals & UI/UX:
 
-Open the `01_Assets/` folder to inspect high-resolution screenshots of the dashboard without needing Power BI installed.
+Open the `Assets` folder to inspect high-resolution screenshots of the dashboard without needing Power BI installed.
 
 ## Author & Contact
 
